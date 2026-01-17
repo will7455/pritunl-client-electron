@@ -6,11 +6,11 @@
     "jquery": "3.5.0",
     "mustache": "4.0.1",
     "request": "2.88.2",
-    "tar": "6.0.1",
-    "ws": "7.2.3"
+    "tar": "7.5.3",
+    "ws": "7.5.10"
   },
   "devDependencies": {
-    "electron": "8.1.1",
+    "electron": "35.7.5",
     "electron-packager": "14.2.1",
     "electron-rebuild": "1.10.1",
     "rcedit": "2.1.1",
